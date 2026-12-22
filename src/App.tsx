@@ -1,4 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import UsersList from "./pages/UserList";
 import "./App.css";
 
 function App() {
@@ -6,9 +8,9 @@ function App() {
     <Router>
       <Routes>
         // TODO3: เพิ่ม Route ไป Home ตรงนี้
-        <Route path="/" element={} />
+        <Route path="/" element={<Home name="Admin"/>} />
         // TODO4: เพิ่ม Route ไป UsersList ตรงนี้
-        <Route path="/users" element={} />
+        <Route path="/users" element={<UsersList/>} />
       </Routes>
     </Router>
   );
